@@ -1,0 +1,1 @@
+API 명세서: https://www.notion.so/API-e441dba72e8d4a67ad41076c63fd566d
